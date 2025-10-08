@@ -1,0 +1,35 @@
+=== RAPORT KOŃCOWY SYMULACJI DRIVE-THRU ===
+
+1. OGÓLNE STATYSTYKI
+Przepustowość systemu:
+count    108.000000
+mean      20.623868
+std        7.494596
+min        9.377968
+25%       12.714387
+50%       19.494554
+75%       28.756167
+max       34.197783
+Name: throughput_per_hour, dtype: float64
+
+2. WYNIKI WEDŁUG TYPU RESTAURACJI
+                 count       mean       std       min        25%        50%        75%        max
+restaurant_type                                                                                  
+1                 54.0  20.553430  7.202718  9.563353  13.020405  19.493689  28.332911  32.068280
+2                 54.0  20.694305  7.842734  9.377968  12.559865  19.624168  28.876827  34.197783
+
+3. WYNIKI WEDŁUG KONFIGURACJI
+                                       count       mean       std        min        25%        50%        75%        max
+num_order_windows num_serving_windows                                                                                   
+1                 1                     18.0  20.971449  7.937331  10.640140  12.406566  20.599197  28.572734  32.314700
+                  2                     18.0  20.561310  7.903012  10.592987  12.163998  20.330789  27.461520  31.997974
+                  3                     18.0  20.172029  7.799316   9.563353  12.146801  18.711432  28.684014  30.949475
+2                 1                     18.0  20.666609  7.112750   9.377968  14.300309  19.631551  28.437197  31.074709
+                  2                     18.0  20.907009  7.939222  11.561706  12.898995  19.282093  29.679957  34.197783
+                  3                     18.0  20.464799  7.291206  10.425333  14.229731  19.427033  28.191508  31.375593
+
+4. WYNIKI ANALIZY STATYSTYCZNEJ
+Test t dla różnicy przepustowości:
+Statystyka t: -0.077
+Wartość p: 0.939
+Poprawa wydajności: 0.5%
